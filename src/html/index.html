@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="stylesheet" href="../css/index.css" />
+    <title>To-Do list Version2</title>
+  </head>
+  <body>
+    <div id="topSide">
+      <button id="hamburgerButton">☰</button>
+
+      <div id="mySidenav" class="sidenav">
+        <a class="closebtn">&times;</a>
+        <a id="settings" href="">Types</a>
+
+        <div
+          style="
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            height: 40px;
+            margin: 40px 20px 0px 20px;
+          "
+        >
+          <input
+            id="task-input"
+            type="text"
+            placeholder="Write a type...."
+            style="
+              border: none;
+              height: 30px;
+              border-radius: 8px;
+              width: calc(100% - 40px);
+              padding-left: 6px;
+            "
+          />
+          <input type="color" class="color-input" />
+        </div>
+
+        <button
+          style="border: none; height: 30px; border-radius: 8px; margin: 0 20px"
+          id="task-add-button"
+        >
+          Add Task Type
+        </button>
+        <div id="types"></div>
+      </div>
+
+      <span id="title">To-Do List</span>
+    </div>
+    <form class="mainSection">
+      <div style="margin-top: 20px; position: relative; width: 100%">
+        <input id="searchInput" type="text" placeholder="Search task ..." />
+        <img
+          src="../../img/search-icon.png"
+          alt=""
+          style="
+            width: 20px;
+            position: absolute;
+            left: 30px;
+            top: 10px;
+            color: #818181;
+          "
+        />
+      </div>
+      <div id="tasks"></div>
+
+      <button id="deleteAll">Delete All</button>
+      <button id="addButton">+</button>
+
+      <div id="myModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <p
+            style="
+              font-size: 30px;
+              font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans',
+                'Helvetica Neue', sans-serif;
+            "
+          >
+            New Task
+          </p>
+          <div id="newTaskContainer">
+            <div id="newTaskTypingSection">
+              <input
+                id="newTaskInput"
+                type="text"
+                placeholder="Write your new task here."
+              />
+              <select name="types" id="modalTypes">
+                <option value="">--Select--</option>
+              </select>
+            </div>
+            <div id="newTaskDoneButton">
+              <button id="addTaskButton">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+    <script>
+      const searchInput = document.getElementById("search");
+      const items = document.querySelectorAll("#list");
+    </script>
+    <script type="module" src="../js/index.js"></script>
+    <script type="module" src="../js/types.js"></script>
+    <script type="module" src="../js/nav.js"></script>
+  </body>
+</html>
